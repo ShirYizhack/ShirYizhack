@@ -12,6 +12,16 @@
 
 ## 🚀 Projects
 
+### 💬 Tzaad Kadima | Service Analytics & Process Automation
+
+- Analyzed 241 incoming calls in R to identify common service requests at a nonprofit organization.
+- Developed an accessible WhatsApp chatbot for event registration and a web portal for staff.
+- In the pilot, registration averaged **2.51 minutes** on WhatsApp versus an estimated **10 minutes** by phone.
+
+🔗 **[View Repository](https://github.com/ShirYizhack/Tzaad-Kadima-Analytics-and-Automation)** · 🎬 **[Watch Project Video](https://github.com/user-attachments/assets/971d0030-2ce5-4a0a-bc5b-7c4815cf3cd8)**
+
+--
+
 ### 👟 Adidas Sales BI Analysis
 
 - Prepared and modeled sales data using SQL Server and ETL processes.
