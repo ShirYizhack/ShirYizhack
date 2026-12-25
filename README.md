@@ -20,7 +20,7 @@
 
 🔗 **[View Repository](https://github.com/ShirYizhack/Tzaad-Kadima-Analytics-and-Automation)** · 🎬 **[Watch Project Video](https://github.com/user-attachments/assets/971d0030-2ce5-4a0a-bc5b-7c4815cf3cd8)**
 
---
+---
 
 ### 👟 Adidas Sales BI Analysis
 
