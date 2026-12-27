@@ -13,6 +13,7 @@
 ## 🚀 Projects
 
 ### 💬 Tzaad Kadima | Service Analytics & Process Automation
+*Developed and implemented at a nonprofit organization serving people who are blind or have low vision.*
 
 - Analyzed 241 incoming calls in R to identify common service requests at a nonprofit organization.
 - Developed an accessible WhatsApp chatbot for event registration and a web portal for staff.
