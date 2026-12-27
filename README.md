@@ -1,5 +1,5 @@
 # Hi, I'm Shir Yitzhak! 👋
-### Data & BI Analyst | Power BI | SQL | DAX | Excel 
+### Data & BI Analyst | SQL | Power BI | Excel | Automation
 
 ---
 
